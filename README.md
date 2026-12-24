@@ -18,7 +18,7 @@ MailOra watches a connected Gmail account, uses Google Gemini to classify each i
 
 ## Live Demo
 
-🔗 **[mail-or-a.dev](https://mail-or-a.dev)**
+🔗 **[mail-or-a.dev](https://mailora-app.duckdns.org/)**
 
 > _TODO: confirm the deployment is live and publicly reachable, and add demo/guest credentials here if you want recruiters to log in without connecting their own inbox._
 
